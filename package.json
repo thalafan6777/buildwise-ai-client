@@ -1,0 +1,7 @@
+{
+  "name": "buildwise-client-portal",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": { "start": "node api/index.js" },
+  "dependencies": { "@supabase/supabase-js": "^2.49.1" }
+}

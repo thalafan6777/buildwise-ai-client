@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827"><title>Projects | BuildWise AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><img src="assets/buildwise-logo.png" alt="BuildWise AI" class="brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'"><span class="brand-fallback">BuildWise <b>AI</b></span></a>
+    <div class="top-actions"><a class="back-link" href="./">← All companies</a><button class="theme-toggle" id="themeToggle" type="button">☼ <span>Light mode</span></button></div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">PROJECT DIRECTORY</p><h1 id="companyTitle">Select a project.</h1>
+      <p class="sub" id="companySubtitle">Choose a project to view its current progress.</p>
+    </section>
+    <div id="status" class="status loading"><span class="spinner"></span> Loading projects…</div>
+    <section id="projectGrid" class="card-grid" aria-live="polite"></section>
+    <footer>Project information is provided by BuildWise AI.</footer>
+  </main>
+  <script src="theme.js"></script><script src="projects.js"></script>
+</body>
+</html>
